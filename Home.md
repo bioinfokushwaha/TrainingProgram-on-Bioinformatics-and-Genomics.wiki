@@ -7,7 +7,7 @@
 
 
 
-[[https://github.com/bioinfokushwaha/NanoBioinformatics_2022/blob/d5709c9e4950be20fec75c26f1f5fe4d12554733/Image/flyer_BIC_2023.tif]]
+[[https://github.com/bioinfokushwaha/NanoBioinformatics_2022/blob/d5709c9e4950be20fec75c26f1f5fe4d12554733/Image/Final flyer_BIC_2023.png]]
 
 
 
